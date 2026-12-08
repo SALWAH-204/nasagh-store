@@ -1,0 +1,78 @@
+import 'package:nasagh_store/models/plant_product.dart';
+
+const List<PlantProduct> kCatalogPlants = [
+  PlantProduct(
+    id: 'p1',
+    nameEn: 'Monstera Deliciosa',
+    nameAr: 'مونستيرا ديليسيوزا',
+    categoryEn: 'Indoor',
+    categoryAr: 'داخلية',
+    price: 120.0,
+    careLevelEn: 'Easy',
+    careLevelAr: 'سهلة',
+    sunlightEn: 'Bright indirect light',
+    sunlightAr: 'إضاءة ساطعة غير مباشرة',
+    wateringEn: 'Once a week',
+    wateringAr: 'مرة أسبوعياً',
+    imageAsset: 'assets/images/plant1.png',
+    descriptionEn:
+        'Iconic tropical indoor plant with split leaves that purifies indoor air.',
+    descriptionAr:
+        'نبتة استوائية داخلية مميزة بأوراقها المقسمة وتنقي هواء المنزل.',
+  ),
+  PlantProduct(
+    id: 'p2',
+    nameEn: 'Snake Plant (Sansevieria)',
+    nameAr: 'نبتة الثعبان (سانسيفيريا)',
+    categoryEn: 'Low Light',
+    categoryAr: 'إضاءة خفيفة',
+    price: 65.0,
+    careLevelEn: 'Very Easy',
+    careLevelAr: 'سهلة جداً',
+    sunlightEn: 'Low to bright light',
+    sunlightAr: 'من إضاءة خفيفة إلى ساطعة',
+    wateringEn: 'Every 2-3 weeks',
+    wateringAr: 'كل أسبوعين إلى 3 أسابيع',
+    imageAsset: 'assets/images/plant2.png',
+    descriptionEn:
+        'Resilient air-purifying succulent ideal for bedrooms and offices.',
+    descriptionAr:
+        'نبتة عصارية قوية ومنقية للهواء، مثالية لغرف النوم والمكاتب.',
+  ),
+  PlantProduct(
+    id: 'p3',
+    nameEn: 'Peace Lily',
+    nameAr: 'زنبق السلام',
+    categoryEn: 'Flowering',
+    categoryAr: 'مزهرة',
+    price: 85.0,
+    careLevelEn: 'Moderate',
+    careLevelAr: 'متوسطة',
+    sunlightEn: 'Medium indirect light',
+    sunlightAr: 'إضاءة متوسطة غير مباشرة',
+    wateringEn: 'Keep soil lightly moist',
+    wateringAr: 'الحفاظ على رطوبة خفيفة للتربة',
+    imageAsset: 'assets/images/plant3.png',
+    descriptionEn:
+        'Elegant dark green foliage topped with graceful white blooms.',
+    descriptionAr: 'أوراق خضراء داكنة أنيقة تتزين بأزهار بيضاء راقية.',
+  ),
+  PlantProduct(
+    id: 'p4',
+    nameEn: 'Fiddle Leaf Fig',
+    nameAr: 'تين الكمان (فيكس ليراتا)',
+    categoryEn: 'Indoor',
+    categoryAr: 'داخلية',
+    price: 175.0,
+    careLevelEn: 'Moderate',
+    careLevelAr: 'متوسطة',
+    sunlightEn: 'Bright filtered light',
+    sunlightAr: 'إضاءة ساطعة مفلترة',
+    wateringEn: 'Weekly when top inch is dry',
+    wateringAr: 'أسبوعياً عند جفاف الطبقة العليا',
+    imageAsset: 'assets/images/plant4.png',
+    descriptionEn:
+        'Statement indoor tree featuring large violin-shaped glossy leaves.',
+    descriptionAr: 'نبتة داخلية بارزة بأوراق كبيرة لامعة بشكل الكمان.',
+  ),
+];
