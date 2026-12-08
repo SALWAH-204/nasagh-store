@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "78449143689",
+    "project_id": "app-firebase-9ca46",
+    "storage_bucket": "app-firebase-9ca46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78449143689:android:e7301e2491416542d4fb58",
+        "android_client_info": {
+          "package_name": "com.example.nasagh_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQ0BBuPJM1-Ik1oW1M9Y8MHqMK5prK4zE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
